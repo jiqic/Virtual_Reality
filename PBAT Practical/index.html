@@ -1,0 +1,19 @@
+<html>
+  <head>
+    <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+    <script src="script.js"></script>
+    <script src="aim.js"></script>
+  </head>
+  <body>
+    <a-scene>
+      <a-plane position="0 0 -4" rotation="-90 0 0" width="100" height="100" repeat="10 10" src="baseplate.png"></a-plane>
+      <a-sky color="#add8e6 "></a-sky>
+      <a-camera> 
+        <a-cursor>
+          <a-text id="time" position="-2 1 -1" value="Time: " color="black"></a-text>
+          <a-text id="score" value=”Score:” position="2 1 -1" color="black"> </a-text>
+        </a-cursor>
+      </a-camera>
+    </a-scene>
+  </body>
+</html>
